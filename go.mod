@@ -3,7 +3,7 @@ module github.com/frgrisk/gomarkdoc
 go 1.24.0
 
 require (
-	github.com/go-git/go-git/v5 v5.16.1
+	github.com/go-git/go-git/v5 v5.16.5
 	github.com/matryer/is v1.4.0
 	github.com/princjef/mageutil v1.0.0
 	github.com/princjef/termdiff v0.1.0
